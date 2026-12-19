@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm M Abdulrehman 👋
 
-<!--
-**abdulrehmancodespk/abdulrehmancodespk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Python & AI Developer | CS Student | Building real projects in public**
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Minhaj University Lahore, focused on Python, Artificial Intelligence, and automation. I learn by building small, practical projects and sharing what actually works, what breaks, and what I learn from it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+- 🐍 Python projects and automation scripts
+- 🤖 AI and Machine Learning experiments
+- 🚀 Building in public, one project at a time
+
+## Currently
+- 🎓 BS Computer Science student
+- 🔭 Exploring Generative AI and Machine Learning
+- 💼 Open to Python / AI internship opportunities
+
+## Connect with me
+- LinkedIn: https://www.linkedin.com/in/m-abdulrehman-46b6663a3/
+
+> Real builds. Real lessons. One project at a time.
